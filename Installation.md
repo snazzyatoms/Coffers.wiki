@@ -1,4 +1,4 @@
-# Installation
+
 
 This page explains how to install Coffers on your server and choose the correct jar for your setup.
 

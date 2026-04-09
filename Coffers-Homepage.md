@@ -1,5 +1,3 @@
-# Coffers
-
 Modern economy platform for Minecraft.
 
 Coffers is a from-scratch economy system built for server owners and plugin developers who want a cleaner alternative to older economy setups, while still keeping Vault compatibility where it matters.

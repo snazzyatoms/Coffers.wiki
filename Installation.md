@@ -107,11 +107,3 @@ Avoid these common setup problems:
 - forgetting to restart after changing storage settings
 - assuming Vault compatibility works when Vault is not installed and the mode is not configured appropriately
 
-## Next Step
-
-After installation, continue to:
-
-- [Configuration](Configuration)
-- [Storage Backends](Storage-Backends)
-- [Vault Compatibility](Vault-Compatibility)
-- [Commands](Commands)
